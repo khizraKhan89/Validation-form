@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title> Signup Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="form-container">
+    <h2>Create Account</h2>
+    <form id="signupForm">
+      <div class="form-group">
+        <input type="text" id="name" name="name" placeholder=" " required />
+        <label for="name">Full Name</label>
+      </div>
+
+      <div class="form-group">
+        <input type="email" id="email" name="email" placeholder=" " required />
+        <label for="email">Email Address</label>
+      </div>
+
+      <div class="form-group">
+        <input type="password" id="password" name="password" placeholder=" " required />
+        <label for="password">Password</label>
+      </div>
+
+      <div class="form-group">
+        <select id="field" name="field" required>
+          <option value="" disabled selected hidden></option>
+          <option value="Data Science">Data Science</option>
+          <option value="Graphic Designing">Graphic Designing</option>
+          <option value="Web and App Development">Web and App Development</option>
+          <option value="AI">AI</option>
+        </select>
+        <label for="field">Field</label>
+      </div>
+
+      <button type="submit">Sign Up</button>
+      <div class="message" id="successMessage"></div>
+    </form>
+  </div>
+
+  <script src="first.js"></script>
+</body>
+</html>
